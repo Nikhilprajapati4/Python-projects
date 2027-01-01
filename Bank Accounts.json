@@ -1,0 +1,20 @@
+{
+    "001": {
+        "Account Number": "001",
+        "Name": "nikhil01",
+        "Father Name": "ramesh01",
+        "Age": 25,
+        "Address": "gamda",
+        "Phone Number": "98898989898",
+        "Balance": 3000.0
+    },
+    "002": {
+        "Account Number": "002",
+        "Name": "rohan",
+        "Father Name": "ramsh",
+        "Age": 22,
+        "Address": "gamnda",
+        "Phone Number": "77377987",
+        "Balance": 0
+    }
+}
